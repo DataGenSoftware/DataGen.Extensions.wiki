@@ -1,5 +1,3 @@
-Changelog
-
 1.5
 - Made ToRomans extensions as obsolete
 - Made ParseRomans extensions as obsolete
